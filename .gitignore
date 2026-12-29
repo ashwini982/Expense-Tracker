@@ -1,0 +1,22 @@
+# Large local toolchains & dependencies
+jdk17/
+maven/
+lib/
+out/
+frontend/node_modules/
+frontend/dist/
+backend/target/
+
+# Compiled Java & IDE files
+*.class
+*.jar
+*.war
+.idea/
+.vscode/
+*.iml
+
+# OS, Archives & Logs
+.DS_Store
+Thumbs.db
+*.log
+*.zip
